@@ -188,6 +188,75 @@ Build the smallest useful version:
 
 This lets an artist get value without surrendering private channels.
 
+## Leander's Likely V0 Boundary
+
+Leander's note gives us a concrete first adopter shape.
+
+He is comfortable giving read-only access to:
+
+- his website and public profiles
+- wallets across chains
+- X / Instagram followers and posts
+- a prebuilt onchain collectors dataset
+- possibly message metadata: who he messaged, how many conversations, and when
+- past mailing-list emails he already sent
+- his own named style rules for email and posts
+
+He is not offering, and the primitive should not ask for first:
+
+- raw private message content
+- full inbox ingestion
+- calendar/location access
+- automatic cross-surface identity merging
+- autonomous outreach
+
+This is the right product wedge. The primitive can start from public/onchain truth plus artist-authored style rules, then use sanitized metadata only where the artist explicitly compresses it before import.
+
+The onchain collector dataset already has a useful low-risk shape:
+
+```ts
+type PublicCollectorRow = {
+  address: string
+  tez: number
+  eth: number
+  sol: number
+  shapes: number
+  base: number
+  first: string
+  last: string
+}
+```
+
+Observed local sample, 2026-05-10:
+
+- 7,961 collector rows
+- chains represented: Tezos, Ethereum, Solana, Shape, Base
+- 273 wallets have holdings across more than one chain
+- earliest activity: 2021-03-12
+- latest activity: 2026-03-11
+
+This is enough to build relationship intelligence without private surveillance:
+
+- who has collected deeply
+- who collected early vs recently
+- which chains or collections define a collector's relationship to the work
+- which wallets might deserve a thank-you, preview, or invitation
+- where identity linkage would be useful but should remain optional and confidence-scored
+
+The first demo should avoid correlating handles, emails, and wallets as an automatic truth claim. Instead, show "possible link" records with provenance and confidence:
+
+```ts
+type PossibleIdentityLink = {
+  subject_a: { kind: 'wallet' | 'email' | 'x_handle' | 'instagram_handle'; value: string }
+  subject_b: { kind: 'wallet' | 'email' | 'x_handle' | 'instagram_handle'; value: string }
+  confidence: 'low' | 'medium' | 'high'
+  evidence: 'self_published' | 'manual_artist_note' | 'signed_proof' | 'same_public_profile' | 'operator_guess'
+  actionability: 'none' | 'review' | 'draft_only' | 'approved_contact'
+}
+```
+
+The product should make correlation useful without making it dangerous. A weak link can help ask "is this the same person?" It should not trigger outreach.
+
 ## How This Applies Beyond SOLIENNE
 
 For GOTHAM, the same primitive becomes a cultural concierge memory:
