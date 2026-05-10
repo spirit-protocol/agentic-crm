@@ -4,6 +4,12 @@
 
 Use OpenAI's GPT Image family for Spirit Protocol graphics.
 
+Current draft asset:
+
+```text
+assets/briefs/agentic-crm-infographic-draft.png
+```
+
 For strict "GPT Images 2.0" parity through hosted tools, use the provider/model exposed as:
 
 ```text
