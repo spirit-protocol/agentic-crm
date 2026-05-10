@@ -316,13 +316,13 @@ This reframes the CRM as a studio/gallerist helper:
 
 ## How This Applies Beyond SOLIENNE
 
-For GOTHAM, the same primitive becomes a cultural concierge memory:
+For GOTHAM / GRETA, the same primitive becomes a cannabis delivery relationship memory:
 
-- remembers guests, tastes, cities, venues, purchases, and invitations
-- suggests who should meet at a dinner
-- drafts one tasteful note around one real reason
-- keeps event follow-up from becoming spam
-- protects private location and social context
+- remembers customer preferences, prior orders, delivery constraints, consent, and compliance boundaries
+- distinguishes product education, reorder reminders, delivery updates, and human-escalation moments
+- drafts one useful note around one real reason: restock, reorder timing, delivery coordination, or support follow-up
+- keeps customer communication from becoming spam or illegal marketing
+- protects regulated purchase history, address/location context, and opt-out state
 
 For MERIAN, it could connect booth conversations, Telegram, public posts, and collected works.
 
