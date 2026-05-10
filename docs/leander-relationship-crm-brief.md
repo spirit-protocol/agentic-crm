@@ -257,6 +257,63 @@ type PossibleIdentityLink = {
 
 The product should make correlation useful without making it dangerous. A weak link can help ask "is this the same person?" It should not trigger outreach.
 
+## Leander's Outreach Style Rules
+
+Leander's email style is intentionally anti-marketing:
+
+- very short
+- usually one sentence, one link, one image
+- plain email, not designed HTML
+- no tracking
+- no personalization tricks
+- no professional email-marketing smell
+- a few emails per year, tied to shows or releases
+- no monthly studio update for the sake of contact
+- no hype mail for digital releases that are not available yet
+- send only when there is something actionable
+
+Sometimes an exhibition note justifies a few paragraphs, but the default is still one clear object and one clear action.
+
+His timing rules:
+
+- shortly before a show or release
+- shortly after a mint opens
+- possibly early save-the-date for IRL events
+- possibly follow-up after a major show
+- otherwise stay quiet
+
+His social style:
+
+- X posts are WIP screenshots/videos, upcoming and past work
+- tries to post daily, but without a hard calendar
+- reposts friends and art he likes
+- mostly avoids drama
+
+This means the primitive should not optimize for frequency, segmentation, or personalization. It should optimize for:
+
+- deciding whether there is a real reason to send
+- getting the artifact, title, subject line, and text ready earlier
+- keeping the email minimal
+- preserving the plain-text/no-tracking convention
+- helping the artist and gallery avoid last-minute coordination pressure
+
+The highest-value workflow may be **pre-send readiness**, not sending:
+
+1. notice an upcoming show, release, or mint
+2. ask for the one artifact or link
+3. draft three subject-line options
+4. draft the minimal email in Leander's voice
+5. flag whether it is too early, too vague, or non-actionable
+6. prepare a send-ready packet for Leander or Mimi
+7. log that the mail went out, without tracking recipients like ad inventory
+
+This reframes the CRM as a studio/gallerist helper:
+
+- not "write more newsletters"
+- not "personalize to everyone"
+- not "track conversions"
+- instead: make the rare necessary email easier, earlier, and cleaner
+
 ## How This Applies Beyond SOLIENNE
 
 For GOTHAM, the same primitive becomes a cultural concierge memory:
