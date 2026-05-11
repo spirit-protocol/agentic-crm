@@ -54,10 +54,19 @@ agentic-crm/
 │   └── recall.md          Context injection at outbound (Rupture 3)
 ├── safety/
 │   └── guardrails.ts      Cooldown, 1+1 cap, bounce halt, dead-man
+├── docs/
+│   ├── leander-relationship-crm-brief.md  Plain-English opportunity + technical strategy
+│   └── agentic-crm-infographic.md         GPT Image prompt + model target
 └── examples/
     └── minimal-loop.ts    ~80 lines: load contact → log event →
                            synthesize context → generate outbound
 ```
+
+## Current strategy brief
+
+For the current plain-English opportunity framing and the proposed privacy-first build path, read [`docs/leander-relationship-crm-brief.md`](docs/leander-relationship-crm-brief.md).
+
+For the shareable visual direction, read [`docs/agentic-crm-infographic.md`](docs/agentic-crm-infographic.md).
 
 This is a scaffolding repo. It is deliberately minimal. Clone it, swap in your agent's persona, your channel, your identity store, your compliance envelope — and you have a working relationship-memory loop in a weekend.
 
