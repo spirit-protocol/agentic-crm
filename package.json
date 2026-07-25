@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "demo": "tsx examples/minimal-loop.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "tsx src/relationship-state.test.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.27.0"
