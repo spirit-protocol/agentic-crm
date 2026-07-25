@@ -13,5 +13,5 @@
     "noEmit": true,
     "allowImportingTsExtensions": false
   },
-  "include": ["schema", "safety", "examples"]
+  "include": ["schema", "safety", "examples", "src"]
 }
